@@ -153,7 +153,7 @@ When I’m away from the keyboard, I’m probably back in Harry Potter or Game o
 
 ## The road so far
 
-**Nibo** · Development Analyst, front end · 2024 to now<br>
+**Nibo** · Development Analyst · 2024 to now<br>
 Moved every project from Angular 15 to 22, rebuilt dozens of AngularJS screens, and worked on invoices, real-time client chat and accounting automation.
 
 **Tytotech** · Intern, then Development Analyst, full stack · 2021 to 2024<br>
