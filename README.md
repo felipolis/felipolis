@@ -14,11 +14,13 @@
 
 <picture><img src="assets/portrait.webp" width="30%" align="right" alt="Painted portrait of Felipe smiling, with Frajola draped over his shoulder."></picture>
 
-I’m Felipe Archanjo, a full-stack developer working with Angular since 2021. By day I’m on the front end at [Nibo](https://www.nibo.com.br), where companies and accounting firms run their finances.
+I’m Felipe Archanjo, a full-stack developer. I started in 2021 as an intern on a telemedicine platform, and today I work at [Nibo](https://www.nibo.com.br), where companies and accounting firms run their finances.
 
-After hours I build whole products on my own: a chat that not even a quantum computer should read, a pirate game made of paper, a 2008 social network brought back to life.
+On the front end, Angular is my day-to-day, but I also like working with React, Svelte and Astro. On the back end, it’s Node.js with NestJS, plus whichever database fits the problem. For desktop apps, I go with Rust.
 
-I like typed code, small pull requests and interfaces that don’t need a manual. When I’m away from the keyboard, I’m probably back in Harry Potter or Game of Thrones, with Frajola for company.
+I also build my own products: a chat that not even a quantum computer should read, a pirate game made of paper, a 2008 social network brought back to life.
+
+When I’m away from the keyboard, I’m probably back in Harry Potter or Game of Thrones, with Frajola for company.
 
 <br clear="right">
 
